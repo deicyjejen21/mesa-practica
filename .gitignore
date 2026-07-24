@@ -1,0 +1,7 @@
+# Archivos que Python genera solo y NO queremos subir a GitHub
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+.venv/
+venv/
